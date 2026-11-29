@@ -1,90 +1,81 @@
-<!-- HEADER ANIMADO Y BIENVENIDA -->
 <div align="center">
- 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=1000&pause=1200&width=700&height=60&v=2&lines=%3E%7C;%3ELoading...%7C;%3EWelcome!+%E0%BC%BC+%E3%81%A4+%E2%95%B9+%E2%95%B9+%E0%BC%BD%E3%81%A4%7C;%3EFranco+Brizzio+here!+(%E2%80%A2%E1%B4%97%E2%80%A2)%7C;%3EFeel+free+to+look+around+(%5E%E2%80%BF%5E)%7C;%3EMore+projects+on+the+way...+(%E2%8C%90%E2%96%A0_%E2%96%A0)%7C;%3ELet's+build+something!+(%E0%B8%87+%E2%80%A2%CC%80_%E2%80%A2%CC%81)%E0%B8%87%7C" alt="Typing SVG" /></a>
-  <br/> 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=1000&pause=1200&width=700&height=60&v=2&lines=%3E%7C;%3ECargando...%7C;%3E%C2%A1Bienvenido!+%E0%BC%BC+%E3%81%A4+%E2%95%B9+%E2%95%B9+%E0%BC%BD%E3%81%A4%7C;%3EFranco+Brizzio+por+ac%C3%A1+(%E2%80%A2%E1%B4%97%E2%80%A2)%7C;%3ESi%C3%A9ntete+libre+de+explorar+mis+repos+(%5E%E2%80%BF%5E)%7C;%3EHay+m%C3%A1s+proyectos+en+camino...+(%E2%8C%90%E2%96%A0_%E2%96%A0)%7C;%3E%C2%A1A+trabajar!+(%E0%B8%87+%E2%80%A2%CC%80_%E2%80%A2%CC%81)%E0%B8%87%7C" alt="Typing SVG" /></a>
-  <br/><br/>
-  
-  <!-- SELECTOR DE IDIOMA -->
-  <p>
-    <b>🌐</b> 
-    <a href="#english">English</a> |
-    <a href="#espanol">Español</a> 
-  </p>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=1000&pause=1200&width=700&height=60&v=2&lines=%3E%7C;%3ECargando...%7C;%3E%C2%A1Bienvenido!+%E0%BC%BC+%E3%81%A4+%E2%95%B9+%E2%95%B9+%E0%BC%BD%E3%81%A4%7C;%3EFranco+Brizzio+por+ac%C3%A1+(%E2%80%A2%E1%B4%97%E2%80%A2)%7C;%3EJava+%C2%B7+Angular+%C2%B7+DevOps+(%5E%E2%80%BF%5E)%7C;%3E%C2%A1A+construir+algo!+(%E0%B8%87+%E2%80%A2%CC%80_%E2%80%A2%CC%81)%E0%B8%87%7C" alt="Typing SVG" /></a>
+
+**Desarrollador Full-Stack · Java / Spring · Angular · DevOps**
+Estudiante de la Tecnicatura en Programación (UTN FRC) · Córdoba, Argentina
+
+<a href="mailto:francobrizzio@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/franco-brizzio"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<sub>🌐 <a href="#english">English version below</a></sub>
+
 </div>
 
-<br/>
+## ( ﾉ ﾟｰﾟ)ﾉ Sobre mí
 
-<!-- SECCIÓN INGLÉS -->
-<div id="english"></div>
+Me gusta diseñar arquitecturas eficientes, modelar bases de datos y escribir código mantenible. Desarrollo backend y frontend, y también me ocupo de llevarlo a producción.
 
-## ( ﾉ ﾟｰﾟ)ﾉ About Me
+Terminé el TPI de la tecnicatura, un proyecto de arquitectura de microservicios donde trabajé con Java, Spring Boot y Angular, con foco en el servicio de **LLM** y los **desafíos prácticos**. Además, administré la operación de los servidores. En el camino aprendí a **orquestar agentes de IA de distintos proveedores**: planificar el trabajo, dividirlo y armar flujos automatizados para construir software.
 
-Hi! I'm a passionate software developer who loves designing efficient architectures, modeling databases, and writing clean, maintainable code.
+## 🛠️ En qué trabajo
 
-I'm constantly learning and currently diving deep into the **AI Agents** ecosystem, exploring how to integrate them into real-world, scalable solutions.
+**Arquitectura de microservicios (TPI)**
+Participé en la arquitectura de microservicios de una plataforma educativa con backend en Spring Boot y frontend en Angular. Mi trabajo se concentró en el servicio de LLM y en los desafíos prácticos. Los repositorios son privados.
+`Java` `Spring Boot` `Angular` `TypeScript` `PostgreSQL` `Docker Compose`
 
-This GitHub space is where I centralize my experiments, personal projects, and proofs of concept. `(⊙_⊙) Wait... let him cook!`
+**Operación y DevOps**
+Administré dos servidores remotos de producción y dos servidores locales:
+- Redeploys controlados, con imágenes versionadas (nunca `latest`) en GHCR
+- Snapshots previos al deploy y rollback documentado
+- Backups cifrados, con verificación de restore
+- Runbooks para incidentes y acceso por Tailscale
 
----
+`Docker` `Linux` `nginx` `Tailscale` `Git`
 
-## Tech Stack & Tools (❍ᴥ❍ʋ)
+**Desarrollo asistido por agentes de IA**
+Planes y flujos de trabajo automatizados con agentes de distintos proveedores, para construir y revisar microservicios.
 
-<!--<div align="center">-->
+## 📂 Proyectos públicos
 
-<p><i>My day-to-day work ecosystem ⸜(｡˃ ᵕ ˂ )⸝</i></p>
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [homeBankingJava](https://github.com/Brf93/homeBankingJava) | Banca online: cuentas, tarjetas, transferencias y préstamos | Java, Spring Boot, PostgreSQL, Vue |
+| [truco_argentino](https://github.com/Brf93/truco_argentino) | Truco contra bot, con y sin flor | JavaScript |
+| [TechTitans-E-commerce](https://github.com/Brf93/TechTitans-E-commerce) | E-commerce de componentes de PC, proyecto en equipo | HTML, CSS, JavaScript |
 
-<!-- STACK IN A SINGLE ROW -->
+## Stack (❍ᴥ❍ʋ)
+
+**Backend:** Java · Spring Boot · JPA/Hibernate · REST
+**Frontend:** Angular · TypeScript · JavaScript · Vue · HTML/CSS
+**Datos:** PostgreSQL · MongoDB · Redis
+**Infra:** Docker · Linux · Git/GitHub · Tailscale · Raspberry Pi
+
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,apple,windows,vscode,java,spring,cs,html,npm,angular,js,ts,postgres,mongo,redis,docker,raspberrypi,github,git,discord,css&theme=dark" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,vue,html,css,postgres,mongo,redis,docker,linux,git,github,raspberrypi,vscode&theme=dark" alt="Technologies" />
 </a>
 
-<br/><br/><br/>
-
-
-<!-- CAJA DE CONTACTO INGLÉS -->
-<table align="center">
-  <tr>
-    <td align="center" valign="middle"><p align="center"><b>Hit me up! (☞ﾟ∀ﾟ)☞</b>&nbsp;&nbsp;<a href="mailto:421562@tecnicatura.frc.utn.edu.ar"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" align="center" /></a>&nbsp;<a href="https://linkedin.com/in/franco-brizzio"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" align="center" /></a></p></td>
-  </tr>
-</table>
-<!--</div>-->
-<br/><br/>
+<br/>
 <hr/>
-<br/>
 
-<!-- SECCIÓN ESPAÑOL -->
-<div id="espanol"></div>
+<!-- ENGLISH -->
+<details id="english">
+<summary><b>🌐 English version</b></summary>
 
-## ( ﾉ ﾟｰﾟ)ﾉ Sobre Mí
+### About me
 
-¡Hola! Soy un apasionado del desarrollo de software. Disfruto diseñar arquitecturas eficientes, modelar bases de datos y escribir código limpio que sea fácil de mantener. 
+I enjoy designing efficient architectures, modeling databases and writing maintainable code. I build backend and frontend, and I also take care of getting it to production.
 
-Actualmente estoy en constante aprendizaje, explorando el ecosistema de **Agentes de IA** y buscando cómo integrarlos en soluciones reales y escalables. 
+I completed the TPI, my degree's capstone: a microservices architecture project built with Java, Spring Boot and Angular, where I focused on the **LLM** service and the **practical challenges**. I also managed server operations. Along the way I learned to **orchestrate AI agents from different providers**: planning the work, splitting it up and building automated workflows to ship software.
 
-Este espacio en GitHub es donde centralizo mis experimentos, proyectos personales y pruebas de concepto. `(⊙_⊙) Wait... let him cook!`
+### What I work on
 
----
+- **Microservices architecture (TPI):** Spring Boot + Angular educational platform (private repos). `Java` `Spring Boot` `Angular` `PostgreSQL` `Docker Compose`
+- **Ops & DevOps:** two remote production servers and two local ones. Controlled redeploys with versioned images, pre-deploy snapshots and rollback, encrypted backups with restore checks, incident runbooks. `Docker` `Linux` `nginx` `Tailscale`
+- **AI-assisted development:** automated plans and workflows with multi-provider agents.
 
-## Stack Tecnológico & Herramientas (❍ᴥ❍ʋ)
+### Contact
 
-<!--<div align="center"> -->
+[francobrizzio@gmail.com](mailto:francobrizzio@gmail.com) · [LinkedIn](https://linkedin.com/in/franco-brizzio)
 
-<p><i>Mi ecosistema de trabajo del día a día ⸜(｡˃ ᵕ ˂ )⸝</i></p>
-
-<!-- STACK EN FILA ÚNICA -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,apple,windows,vscode,java,spring,cs,html,npm,angular,js,ts,postgres,mongo,redis,docker,raspberrypi,github,git,discord,css&theme=dark" alt="Technologies" />
-</a>
-
-<br/><br/><br/>
-
-<!-- CAJA DE CONTACTO ESPAÑOL -->
-<table align="center">
-  <tr>
-    <td align="center" valign="middle"><p align="center"><b>Contactame! (☞ﾟ∀ﾟ)☞</b>&nbsp;&nbsp;<a href="mailto:421562@tecnicatura.frc.utn.edu.ar"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" align="center" /></a>&nbsp;<a href="https://linkedin.com/in/franco-brizzio"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" align="center" /></a></p></td>
-  </tr>
-</table>
-
-<!--</div>-->
+</details>
