@@ -16,45 +16,39 @@ Estudiante de la Tecnicatura en Programación (UTN FRC) · Córdoba, Argentina
 
 ## ( ﾉ ﾟｰﾟ)ﾉ Sobre mí
 
-Me gusta diseñar arquitecturas eficientes, modelar bases de datos y escribir código mantenible. Desarrollo backend y frontend, y también me ocupo de llevarlo a producción.
+Me gusta diseñar arquitecturas, modelar bases de datos y escribir código mantenible, y también llevarlo a producción y operarlo. Trabajo en equipos grandes y en proyectos propios, con **desarrollo asistido por agentes de IA**: planifico, coordino agentes de distintos proveedores, verifico lo que entregan y dejo las reglas por escrito.
 
-Terminé el TPI de la tecnicatura, un proyecto de arquitectura de microservicios donde trabajé con Java, Spring Boot y Angular, con foco en el servicio de **LLM** y los **desafíos prácticos**. Además, administré la operación de los servidores. En el camino aprendí a **orquestar agentes de IA de distintos proveedores**: planificar el trabajo, dividirlo y armar flujos automatizados para construir software.
+## 🧩 Lo que hice en el TPI (UTN FRC, 2026)
 
-## 🛠️ En qué trabajo
+Plataforma educativa de microservicios Spring Boot + Angular. Los repos son privados, así que cuento el trabajo sin enlaces.
 
-**Arquitectura de microservicios (TPI)**
-Participé en la arquitectura de microservicios de una plataforma educativa con backend en Spring Boot y frontend en Angular. Mi trabajo se concentró en el servicio de LLM y en los desafíos prácticos. Los repositorios son privados.
-`Java` `Spring Boot` `Angular` `TypeScript` `PostgreSQL` `Docker Compose`
+- **Servicio de evaluación con IA** (Java 21, Spring Boot, Kafka): uno de los contribuyentes principales, con 670+ commits y ~40 PRs. Políticas de IA por función y organización, y calibración del evaluador con equipo A/B, árbitro y copiloto para el docente.
+- **Cliente de escritorio con microVM en macOS** (Electron, TypeScript): el entorno del alumno corre en una VM aislada, con capas de stack firmadas y terminal real. 26 PRs.
+- **Frontend Angular 22**: 20 PRs mergeados, entre ellos el panel de políticas de IA, el wizard de calibración docente y el de lanzamiento de desafíos prácticos.
+- **Colaboración**: 74 PRs revisados y ~40 issues abiertos.
 
-**Operación y DevOps**
-Administré dos servidores remotos de producción y dos servidores locales:
-- Redeploys controlados, con imágenes versionadas (nunca `latest`) en GHCR
-- Snapshots previos al deploy y rollback documentado
-- Backups cifrados, con verificación de restore
-- Runbooks para incidentes y acceso por Tailscale
+## 🃏 Codemon TCG (Programación III, 2026)
 
-`Docker` `Linux` `nginx` `Tailscale` `Git`
+Juego de cartas online en equipo: Spring Boot, Angular, PostgreSQL, Redis y WebSocket, con matchmaking por ELO y partidas contra bot. Segundo contribuyente, con 227 commits y 42 PRs mergeados.
 
-**Desarrollo asistido por agentes de IA**
-Planes y flujos de trabajo automatizados con agentes de distintos proveedores, para construir y revisar microservicios.
+## 🛠️ DevOps y agentes de IA
 
-## 📂 Proyectos públicos
+- **Deploy y backups del TPI:** cola de deploys con snapshot previo, imágenes versionadas por commit, healthcheck y rollback por manifiestos con hashes. Backups con segunda copia fuera del host y secretos cifrados con GPG.
+- **Orquestación de agentes** de distintos proveedores (Claude, Codex, Gemini, OpenCode) con patrón orquestador–workers, skills propias de auditoría y reglas operativas escritas.
+- **Servidores propios** con la plataforma completa en Docker Compose, accesibles por Tailscale.
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| [homeBankingJava](https://github.com/Brf93/homeBankingJava) | Banca online: cuentas, tarjetas, transferencias y préstamos | Java, Spring Boot, PostgreSQL, Vue |
-| [truco_argentino](https://github.com/Brf93/truco_argentino) | Truco contra bot, con y sin flor | JavaScript |
-| [TechTitans-E-commerce](https://github.com/Brf93/TechTitans-E-commerce) | E-commerce de componentes de PC, proyecto en equipo | HTML, CSS, JavaScript |
+## 📂 Proyectos
+
+| Proyecto | Descripción |
+|---|---|
+| [homeBankingJava](https://github.com/Brf93/homeBankingJava) | Banca online con Spring Boot, PostgreSQL y Vue |
+| [truco_argentino](https://github.com/Brf93/truco_argentino) | Truco contra bot, con y sin flor |
+| quiz-maker (privado) | Quizzes de práctica basados en la taxonomía de Bloom, con tutor y simulacros |
 
 ## Stack (❍ᴥ❍ʋ)
 
-**Backend:** Java · Spring Boot · JPA/Hibernate · REST
-**Frontend:** Angular · TypeScript · JavaScript · Vue · HTML/CSS
-**Datos:** PostgreSQL · MongoDB · Redis
-**Infra:** Docker · Linux · Git/GitHub · Tailscale · Raspberry Pi
-
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,vue,html,css,postgres,mongo,redis,docker,linux,git,github,raspberrypi,vscode&theme=dark" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,vue,tailwind,electron,postgres,mongo,redis,kafka,docker,linux,git,github,raspberrypi,vscode&theme=dark" alt="Technologies" />
 </a>
 
 <br/>
@@ -66,15 +60,24 @@ Planes y flujos de trabajo automatizados con agentes de distintos proveedores, p
 
 ### About me
 
-I enjoy designing efficient architectures, modeling databases and writing maintainable code. I build backend and frontend, and I also take care of getting it to production.
+I design architectures, model databases and write maintainable code, and I also ship and operate it. I work in large teams and on personal projects, using **AI-agent-assisted development**: I plan, coordinate agents from different providers, verify their output and write the rules down.
 
-I completed the TPI, my degree's capstone: a microservices architecture project built with Java, Spring Boot and Angular, where I focused on the **LLM** service and the **practical challenges**. I also managed server operations. Along the way I learned to **orchestrate AI agents from different providers**: planning the work, splitting it up and building automated workflows to ship software.
+### TPI (UTN FRC, 2026)
 
-### What I work on
+Educational microservices platform (Spring Boot + Angular). Repos are private, so no links.
 
-- **Microservices architecture (TPI):** Spring Boot + Angular educational platform (private repos). `Java` `Spring Boot` `Angular` `PostgreSQL` `Docker Compose`
-- **Ops & DevOps:** two remote production servers and two local ones. Controlled redeploys with versioned images, pre-deploy snapshots and rollback, encrypted backups with restore checks, incident runbooks. `Docker` `Linux` `nginx` `Tailscale`
-- **AI-assisted development:** automated plans and workflows with multi-provider agents.
+- **AI evaluation service** (Java 21, Spring Boot, Kafka): one of the main contributors, 670+ commits and ~40 PRs. Per-function, per-organization AI policies and evaluator calibration (A/B team, arbiter, teacher copilot).
+- **Desktop client with a macOS microVM** (Electron, TypeScript): isolated student environment with signed stack layers and a real terminal. 26 PRs.
+- **Angular 22 frontend:** 20 merged PRs, including the AI policy admin and the calibration and launch wizards.
+- **Collaboration:** 74 PRs reviewed, ~40 issues opened.
+
+### Codemon TCG
+
+Online card game built as a team (Spring Boot, Angular, PostgreSQL, Redis, WebSocket). 2nd contributor, 227 commits, 42 merged PRs.
+
+### DevOps and AI agents
+
+Deploy and backup pipeline for the TPI (pre-deploy snapshots, commit-versioned images, health checks, hash-verified rollback, off-host copies, GPG-encrypted secrets). Multi-provider agent orchestration with an orchestrator–workers pattern. Own servers running the full platform over Tailscale.
 
 ### Contact
 
