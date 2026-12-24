@@ -20,7 +20,7 @@ I co-led a team on a microservices learning platform and created the automated d
 
 ## Featured projects
 
-**🧠 AI learning platform** · UTN, 2026<br/>
+**🧠 AulaQuest, AI learning platform** · UTN, 2026<br/>
 Microservices platform built by our whole class. I co-led the team behind the AI service.
 
 <details>
@@ -50,7 +50,7 @@ Chat assistant and pipeline that let every team deploy its own services by askin
 
 </details>
 
-**🃏 Online trading card game (Codemon TCG)** · UTN, team of 6, 2026<br/>
+**🃏 Codemon TCG, online trading card game** · UTN, team of 6, 2026<br/>
 Card game with real-time matches, ranked play and bots.
 
 <details>
@@ -58,7 +58,7 @@ Card game with real-time matches, ranked play and bots.
 
 - Built the game engine: turn phases, attacks, damage, status conditions and win conditions
 - Built the bots, matchmaking and the ranking system
-- Designed the login, home and play screens, with animations, holographic cards and mobile support
+- Designed the login, home and play screens, with animations and holographic cards
 
 `Java 21` `Spring Boot` `WebSocket` `Redis` `PostgreSQL` `Angular` `Docker`
 
@@ -117,9 +117,9 @@ Co-lideré un equipo en una plataforma de aprendizaje con microservicios y creé
 
 ### Proyectos destacados
 
-- **🧠 Plataforma de aprendizaje con IA** (UTN, 2026): calibración del evaluador de IA, gestión de claves de proveedores y app de escritorio para macOS con micro VM.
+- **🧠 AulaQuest, plataforma de aprendizaje con IA** (UTN, 2026): calibración del evaluador de IA, gestión de claves de proveedores y app de escritorio para macOS con micro VM.
 - **🚀 Despliegue automatizado con agentes de IA** (UTN, 2026): asistente por Telegram y pipeline con backup, compilación, despliegue y verificación en tres servidores. También administré los servidores y los accesos por SSH.
-- **🃏 Juego de cartas online (Codemon TCG)** (UTN, equipo de 6, 2026): motor de juego, bots, emparejamiento, ranking y las pantallas de login, inicio y juego.
+- **🃏 Codemon TCG, juego de cartas online** (UTN, equipo de 6, 2026): motor de juego, bots, emparejamiento, ranking y las pantallas de login, inicio y juego.
 - **📝 [Quiz Maker](https://quiz.codyssey.site)** (personal, 2026): cuestionarios de práctica con tutor de IA y modo de examen oral. Lo hice para preparar mis finales, y lo uso.
 - **💊 [Gestión de farmacia](https://github.com/Brf93/TPLogicaWebApi)** (UTN, equipo de 2, 2025): filtros, facturación, validaciones y todo el frontend, más factura en PDF y JWT por rol.
 
