@@ -1,90 +1,114 @@
-<!-- HEADER ANIMADO Y BIENVENIDA -->
 <div align="center">
- 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=1000&pause=1200&width=700&height=60&v=2&lines=%3E%7C;%3ELoading...%7C;%3EWelcome!+%E0%BC%BC+%E3%81%A4+%E2%95%B9+%E2%95%B9+%E0%BC%BD%E3%81%A4%7C;%3EFranco+Brizzio+here!+(%E2%80%A2%E1%B4%97%E2%80%A2)%7C;%3EFeel+free+to+look+around+(%5E%E2%80%BF%5E)%7C;%3EMore+projects+on+the+way...+(%E2%8C%90%E2%96%A0_%E2%96%A0)%7C;%3ELet's+build+something!+(%E0%B8%87+%E2%80%A2%CC%80_%E2%80%A2%CC%81)%E0%B8%87%7C" alt="Typing SVG" /></a>
-  <br/> 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=1000&pause=1200&width=700&height=60&v=2&lines=%3E%7C;%3ECargando...%7C;%3E%C2%A1Bienvenido!+%E0%BC%BC+%E3%81%A4+%E2%95%B9+%E2%95%B9+%E0%BC%BD%E3%81%A4%7C;%3EFranco+Brizzio+por+ac%C3%A1+(%E2%80%A2%E1%B4%97%E2%80%A2)%7C;%3ESi%C3%A9ntete+libre+de+explorar+mis+repos+(%5E%E2%80%BF%5E)%7C;%3EHay+m%C3%A1s+proyectos+en+camino...+(%E2%8C%90%E2%96%A0_%E2%96%A0)%7C;%3E%C2%A1A+trabajar!+(%E0%B8%87+%E2%80%A2%CC%80_%E2%80%A2%CC%81)%E0%B8%87%7C" alt="Typing SVG" /></a>
-  <br/><br/>
-  
-  <!-- SELECTOR DE IDIOMA -->
-  <p>
-    <b>🌐</b> 
-    <a href="#english">English</a> |
-    <a href="#espanol">Español</a> 
-  </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=1800&pause=1200&center=true&vCenter=true&width=700&height=60&lines=%3E+Loading...;%3E+Franco+Brizzio+here!+(%E2%80%A2%E1%B4%97%E2%80%A2);%3E+Backend+Developer+%7C+Java+%26+Spring+Boot;%3E+Building+with+AI+agents+(%E2%8C%90%E2%96%A0_%E2%96%A0);%3E+Let's+build+something!+(%E0%B8%87+%E2%80%A2%CC%80_%E2%80%A2%CC%81)%E0%B8%87" alt="Franco Brizzio, Backend Developer, Java and Spring Boot" />
+
+<a href="mailto:francobrizzio@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/franco-brizzio"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<sub>🇦🇷 Versión en español al final</sub>
+
 </div>
 
-<br/>
+## About me
 
-<!-- SECCIÓN INGLÉS -->
-<div id="english"></div>
+Backend developer focused on **Java and Spring Boot**, studying Programming at UTN (Argentina).
+I co-led the AI service team on a microservices learning platform and built the game engine for an online card game.
 
-## ( ﾉ ﾟｰﾟ)ﾉ About Me
+- **Looking for:** my first developer role, remote, in backend, AI or infrastructure
+- **Exploring:** AI agents and running LLMs locally
+- **How I work:** I get a complete, working MVP first, then test it, then polish it
 
-Hi! I'm a passionate software developer who loves designing efficient architectures, modeling databases, and writing clean, maintainable code.
+## Featured projects
 
-I'm constantly learning and currently diving deep into the **AI Agents** ecosystem, exploring how to integrate them into real-world, scalable solutions.
+**🧠 AI learning platform** · UTN, 2026<br/>
+Microservices platform built by our whole class. I co-led the team behind the AI service.
 
-This GitHub space is where I centralize my experiments, personal projects, and proofs of concept. `(⊙_⊙) Wait... let him cook!`
+<details>
+<summary>What I did</summary>
+
+- Built the calibration flow for the AI evaluator, which compares its grades with human grading
+- Built the management of AI provider keys and the rules for how each one is used
+- Built the macOS version of the desktop app, which runs each challenge inside an isolated micro VM
+
+`Java 21` `Spring Boot` `Kafka` `Angular` `Electron` `Docker`
+
+</details>
+
+**🃏 Codemon TCG** · UTN, team of 6, 2026<br/>
+Online trading card game with real-time matches, ranked play and bots.
+
+<details>
+<summary>What I did</summary>
+
+- Built the game engine: turn phases, attacks, damage, status conditions and win conditions
+- Built the bots, matchmaking and the ranking system
+- Designed much of the frontend, including the holographic cards and battle animations
+
+`Java 21` `Spring Boot` `WebSocket` `Redis` `PostgreSQL` `Angular` `Docker`
+
+</details>
+
+**📝 [Quiz Maker](https://quiz.codyssey.site)** · personal project, 2026<br/>
+Practice quizzes with an AI tutor and an oral exam mode. I built it for my own finals, and I use it.
+
+<details>
+<summary>More about it</summary>
+
+- 400+ quizzes by topic and level, based on Bloom's taxonomy
+- Self-hosted on my Raspberry Pi
+
+`Python` `FastAPI` `JavaScript`
+
+</details>
+
+**💊 [Pharmacy management](https://github.com/Brf93/TPLogicaWebApi)** · UTN, team of 2, 2025<br/>
+REST API and web client for managing medicines, customers and sales.
+
+<details>
+<summary>What I did</summary>
+
+- Built the search filters, invoicing, validations and the whole frontend
+- Added PDF invoices and role-based JWT authorization, which weren't required
+
+`C#` `.NET 8` `EF Core` `SQL Server` `JavaScript`
+
+</details>
+
+## Tech stack
+
+<table>
+  <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,kafka&theme=dark" height="40" alt="Java, Spring, C#, .NET, Kafka" /></td></tr>
+  <tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="40" alt="PostgreSQL, Redis" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" /></td></tr>
+  <tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=angular,ts,js,html,css&theme=dark" height="40" alt="Angular, TypeScript, JavaScript, HTML, CSS" /></td></tr>
+  <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,docker,raspberrypi&theme=dark" height="40" alt="Git, Docker, Raspberry Pi" /></td></tr>
+  <tr><td><b>Systems</b></td><td><img src="https://skillicons.dev/icons?i=linux,apple,windows&theme=dark" height="40" alt="Linux, macOS, Windows" /></td></tr>
+</table>
 
 ---
 
-## Tech Stack & Tools (❍ᴥ❍ʋ)
+<details>
+<summary><b>🇦🇷 Leer en español</b></summary>
 
-<!--<div align="center">-->
+### Sobre mí
 
-<p><i>My day-to-day work ecosystem ⸜(｡˃ ᵕ ˂ )⸝</i></p>
+Desarrollador backend enfocado en **Java y Spring Boot**, estudiante de la Tecnicatura en Programación (UTN).
+Co-lideré el equipo del servicio de IA en una plataforma de aprendizaje con microservicios y desarrollé el motor de un juego de cartas online.
 
-<!-- STACK IN A SINGLE ROW -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,apple,windows,vscode,java,spring,cs,html,npm,angular,js,ts,postgres,mongo,redis,docker,raspberrypi,github,git,discord,css&theme=dark" alt="Technologies" />
-</a>
+- **Busco:** mi primer puesto en desarrollo, remoto, en backend, IA o infraestructura
+- **Explorando:** agentes de IA y modelos de lenguaje locales
+- **Cómo trabajo:** primero un MVP completo que funcione, después lo pruebo y al final lo pulo
 
-<br/><br/><br/>
+### Proyectos destacados
 
+- **🧠 Plataforma de aprendizaje con IA** (UTN, 2026): calibración del evaluador de IA, gestión de claves de proveedores y app de escritorio para macOS con micro VM.
+- **🃏 Codemon TCG** (UTN, equipo de 6, 2026): motor de juego, bots, emparejamiento, ranking y gran parte del frontend.
+- **📝 [Quiz Maker](https://quiz.codyssey.site)** (personal, 2026): cuestionarios de práctica con tutor de IA y modo de examen oral. Lo hice para preparar mis finales, y lo uso.
+- **💊 [Gestión de farmacia](https://github.com/Brf93/TPLogicaWebApi)** (UTN, equipo de 2, 2025): filtros, facturación, validaciones y todo el frontend, más factura en PDF y JWT por rol.
 
-<!-- CAJA DE CONTACTO INGLÉS -->
-<table align="center">
-  <tr>
-    <td align="center" valign="middle"><p align="center"><b>Hit me up! (☞ﾟ∀ﾟ)☞</b>&nbsp;&nbsp;<a href="mailto:421562@tecnicatura.frc.utn.edu.ar"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" align="center" /></a>&nbsp;<a href="https://linkedin.com/in/franco-brizzio"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" align="center" /></a></p></td>
-  </tr>
-</table>
-<!--</div>-->
-<br/><br/>
-<hr/>
-<br/>
+</details>
 
-<!-- SECCIÓN ESPAÑOL -->
-<div id="espanol"></div>
+<div align="center">
 
-## ( ﾉ ﾟｰﾟ)ﾉ Sobre Mí
+`(⊙_⊙) Wait... let him cook!`
 
-¡Hola! Soy un apasionado del desarrollo de software. Disfruto diseñar arquitecturas eficientes, modelar bases de datos y escribir código limpio que sea fácil de mantener. 
-
-Actualmente estoy en constante aprendizaje, explorando el ecosistema de **Agentes de IA** y buscando cómo integrarlos en soluciones reales y escalables. 
-
-Este espacio en GitHub es donde centralizo mis experimentos, proyectos personales y pruebas de concepto. `(⊙_⊙) Wait... let him cook!`
-
----
-
-## Stack Tecnológico & Herramientas (❍ᴥ❍ʋ)
-
-<!--<div align="center"> -->
-
-<p><i>Mi ecosistema de trabajo del día a día ⸜(｡˃ ᵕ ˂ )⸝</i></p>
-
-<!-- STACK EN FILA ÚNICA -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,apple,windows,vscode,java,spring,cs,html,npm,angular,js,ts,postgres,mongo,redis,docker,raspberrypi,github,git,discord,css&theme=dark" alt="Technologies" />
-</a>
-
-<br/><br/><br/>
-
-<!-- CAJA DE CONTACTO ESPAÑOL -->
-<table align="center">
-  <tr>
-    <td align="center" valign="middle"><p align="center"><b>Contactame! (☞ﾟ∀ﾟ)☞</b>&nbsp;&nbsp;<a href="mailto:421562@tecnicatura.frc.utn.edu.ar"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" align="center" /></a>&nbsp;<a href="https://linkedin.com/in/franco-brizzio"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" align="center" /></a></p></td>
-  </tr>
-</table>
-
-<!--</div>-->
+</div>
