@@ -15,7 +15,7 @@ Full stack developer with a stronger focus on backend, working mainly with **Jav
 I co-led a team on a microservices learning platform and created the automated deployment system that every team used.
 
 - **Looking for:** my first developer role, on-site in Córdoba, hybrid or remote
-- **Exploring:** AI agents, local LLMs, and monitoring with Prometheus and Grafana on my own servers
+- **Exploring:** AI agents, local LLMs and server infrastructure
 - **How I work:** I get a complete, working MVP first, then test it, then polish it. I work with AI agents every day: I plan, review and own the result
 
 ## Featured projects
@@ -96,8 +96,7 @@ REST API and web client for managing medicines, customers and sales.
   <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,kafka&theme=dark" height="40" alt="Java, Spring, C#, .NET, Kafka" /></td></tr>
   <tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="40" alt="PostgreSQL, Redis" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" /></td></tr>
   <tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=angular,ts,js,html,css&theme=dark" height="40" alt="Angular, TypeScript, JavaScript, HTML, CSS" /></td></tr>
-  <tr><td><b>Infrastructure</b></td><td><img src="https://skillicons.dev/icons?i=nginx,githubactions&theme=dark" height="40" alt="Nginx, GitHub Actions" /></td></tr>
-  <tr><td><b>Learning</b></td><td><img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" height="40" alt="Prometheus, Grafana" /></td></tr>
+  <tr><td><b>Infrastructure</b></td><td><img src="https://skillicons.dev/icons?i=nginx,githubactions,prometheus,grafana&theme=dark" height="40" alt="Nginx, GitHub Actions, Prometheus, Grafana" /></td></tr>
   <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,docker,raspberrypi&theme=dark" height="40" alt="Git, Docker, Raspberry Pi" /></td></tr>
   <tr><td><b>Systems</b></td><td><img src="https://skillicons.dev/icons?i=linux,apple,windows&theme=dark" height="40" alt="Linux, macOS, Windows" /></td></tr>
 </table>
@@ -113,7 +112,7 @@ Desarrollador full stack con más foco en backend. Trabajo sobre todo con **Java
 Co-lideré un equipo en una plataforma de aprendizaje con microservicios y creé el sistema de despliegue automatizado que usaron todos los equipos.
 
 - **Busco:** mi primer puesto en desarrollo, presencial en Córdoba, híbrido o remoto
-- **Explorando:** agentes de IA, modelos de lenguaje locales y monitoreo con Prometheus y Grafana en mis propios servidores
+- **Explorando:** agentes de IA, modelos de lenguaje locales e infraestructura de servidores
 - **Cómo trabajo:** primero un MVP completo que funcione, después lo pruebo y al final lo pulo. Trabajo con agentes de IA a diario: planifico, reviso y me hago cargo del resultado
 
 ### Proyectos destacados
