@@ -16,7 +16,7 @@ I co-led a team on a microservices learning platform and created the automated d
 
 - **Looking for:** my first developer role, on-site in Córdoba, hybrid or remote
 - **Exploring:** AI agents, local LLMs and server infrastructure
-- **How I work:** I get a complete, working MVP first, then test it, then polish it. I work with AI agents every day: I plan, review and own the result
+- **How I work:** I get a complete, working MVP first, then test it, then polish it. I work with AI agents every day: I set the plan, review the changes and test the result before calling it done
 
 ## Featured projects
 
@@ -113,7 +113,7 @@ Co-lideré un equipo en una plataforma de aprendizaje con microservicios y creé
 
 - **Busco:** mi primer puesto en desarrollo, presencial en Córdoba, híbrido o remoto
 - **Explorando:** agentes de IA, modelos de lenguaje locales e infraestructura de servidores
-- **Cómo trabajo:** primero un MVP completo que funcione, después lo pruebo y al final lo pulo. Trabajo con agentes de IA a diario: planifico, reviso y me hago cargo del resultado
+- **Cómo trabajo:** primero un MVP completo que funcione, después lo pruebo y al final lo pulo. Trabajo con agentes de IA a diario: defino el plan, reviso los cambios y pruebo el resultado antes de darlo por terminado
 
 ### Proyectos destacados
 
